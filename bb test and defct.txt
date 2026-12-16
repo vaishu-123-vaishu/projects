@@ -1,0 +1,49 @@
+
+Q: Write one test case and one defect for big basket application?
+
+
+
+                 TEST CASE 
+
+Verify that an available milk product can be added to the cart.
+===================================================================================
+
+                    TEST CASE REPORT
+Test Case ID: BB_TC_001
+Test Case Title: Verify that the user can add a milk product to the cart.
+Module Name: Add to Cart
+Precondition: BigBasket website is accessible and the milk product is available.
+Test Data: Milk
+Test URL: https://www.bigbasket.com/
+Test Steps: Open BigBasket, search for milk, select an available product, click Add to Cart, and open the shopping cart.
+Expected Result: The selected milk product should be added to the cart with the correct quantity and price.
+Actual Result: To be updated after test execution.
+Status: Not Executed
+
+===========================================================================================================================================
+
+                DEFECT REPORT
+
+Defect ID: BB_BUG_001
+Build Name: BigBasket Web Application
+Build ID: BB_BUILD_01
+Release Name: BigBasket Release 1.0
+Module Name: Add to Cart
+Status: New
+Severity: High
+Priority: High
+Reporter: Vaishnavi
+Assigned To: Development Team
+Test Case Reference: BB_TC_001
+Test Data: Milk
+Test URL: https://www.bigbasket.com/
+Test Story Point: 1
+Developer Story Point: Not Estimated
+Defect Summary / Bug Summary / Brief Description: Selected product is not added to the cart.
+Detailed Description: When the user searches for milk, selects an available product,
+ and clicks the Add to Cart button, the selected product does not appear in the shopping cart.
+Attach Screenshot: Attach a screenshot showing the issue.
+Actual Result: The selected milk product is not displayed in the cart after clicking Add to Cart.
+Expected Result: The selected milk product should be added to the cart and displayed with the correct quantity and price.
+Cc: Not Applicable
+Comments: NA

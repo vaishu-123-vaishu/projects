@@ -1,0 +1,31 @@
+write ft scenarios on big basket application?
+1.login with valid mobile number and otp
+2. login with invalid otp
+3.search valid product eg:milk
+4. search invalid product 
+5. verify catagory list-fruits, vegetables, atta etc.
+6.verify filter- brand,price,discount
+7.verify product details
+8.add multiple different products to basket
+9.remove product from basket
+10. verify total price calcuation
+11.verify empty basket page
+12. add new delivery address 
+15.place order with cod
+16.verify order confirmation page
+17.verify my orders history
+18.verify cancel order
+19. verify reorder from my orders
+
+
+integration scenarios on on big basket application?
+1. when user does payment via upi/card chec wheather payment gateway opens and after succesful order s confrimed in app
+2. when paymnet fials check order is not placed in bigbasket
+3.whe order is placed succesfully check user recives order confrimation sms and email
+4. when user adds new address using google maps. checks pincode and location are auto filled corectly
+5.when product stock is zero check add to button is disabled and shows out of stock
+6.when user applied valid coupon code, check discount amount is calculated correclty and final payable  amount is updated
+7. when order is placed check same ordre details are sent to delivery boy application
+8. when user pays using paytm wallet and bb wallet check wallet balance is deducted and tarsaction history is updated
+9.when user cancles order check refund amount is credited back to original payment wallet
+10.when useer selects cod check no payment gateway is called and order is confrimed 

@@ -1,0 +1,201 @@
+package auto_elements;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.Keys;
+
+
+public class test_scripts {
+
+	public static void main(String[] args)
+	{
+
+		
+		        WebDriver driver = new ChromeDriver();
+
+		        driver.get("https://www.facebook.com/");
+
+		        driver.findElement(By.id("_R_c9l6neappb6amH1_")).sendKeys("test@gmail.com");
+
+		        Actions a = new Actions(driver);
+
+		        a.keyDown(Keys.CONTROL).sendKeys("a").keyUp(Keys.CONTROL).perform();
+
+		        a.keyDown(Keys.CONTROL).sendKeys("c").keyUp(Keys.CONTROL).perform();
+
+		        a.sendKeys(Keys.TAB).perform();
+
+		        a.keyDown(Keys.CONTROL).sendKeys("v").keyUp(Keys.CONTROL).perform();
+
+		}
+	}
+
+=================================================================================================================================
+package auto_elements;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+
+
+public class test_scripts {
+
+	public static void main(String[] args)
+	{
+		
+		        WebDriver driver = new ChromeDriver();
+
+		        driver.get("https://www.facebook.com/");
+
+		        driver.findElement(By.linkText("Create new account")).click();
+
+		        WebElement firstname = driver.findElement(By.id("_R_1cl2p4jikacppb6amH1_"));
+		        WebElement surname = driver.findElement(By.id("_R_1kl2p4jikacppb6amH1_"));
+
+		        int a = firstname.getLocation().getY();
+		        int b = surname.getLocation().getY();
+
+		        if (a == b)
+		        {
+		            System.out.println("Both fields are aligned");
+		        }
+		        else
+		        {
+		            System.out.println("Both fields are not aligned");
+		        }
+
+		    }
+		}
+Oct 25, 2026 10:50:17 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 155, returning the closest version; found: 152; Please update to a Selenium version that supports CDP version 155
+Both fields are aligned
+===========================================================================================================
+package auto_elements;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+
+public class test_scripts {
+
+	public static void main(String[] args)
+	{
+		
+		        
+		                WebDriver driver = new ChromeDriver();
+
+		                driver.get("https://www.saucedemo.com/");
+
+		                WebElement un = driver.findElement(By.id("user-name"));
+		                WebElement pwd = driver.findElement(By.id("password"));
+
+		                System.out.println(un.getSize().equals(pwd.getSize()));
+
+		            
+		        }
+}
+Oct 25, 2026 10:52:39 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 155, returning the closest version; found: 152; Please update to a Selenium version that supports CDP version 155
+true
+============================================================================================================
+package auto_elements;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+
+public class test_scripts {
+
+	public static void main(String[] args)
+	{
+		
+		
+		        WebDriver driver = new ChromeDriver();
+
+		        driver.get("https://www.facebook.com/");
+
+		        driver.findElement(By.id("_R_c9l6neappb6amH1_")).sendKeys("test@gmail.com");
+
+		        System.out.println(driver.findElement(By.id("_R_c9l6neappb6amH1_")).getAttribute("value"));
+
+		    }
+		}
+Oct 25, 2026 10:58:04 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 155, returning the closest version; found: 152; Please update to a Selenium version that supports CDP version 155
+test@gmail.com
+============================================================================================================
+package auto_elements;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+
+public class test_scripts {
+
+	public static void main(String[] args)
+	{
+		        WebDriver driver = new ChromeDriver();
+
+		        driver.manage().window().maximize();
+
+		        driver.get("https://www.flipkart.com/");
+
+		        String text = driver.findElement(By.name("q")).getAttribute("placeholder");
+
+		        System.out.println(text);
+
+		        System.out.println(text.contains("Search"));
+
+		    }
+		}
+		
+WARNING: Unable to find an exact match for CDP version 155, returning the closest version; found: 152; Please update to a Selenium version that supports CDP version 155
+Search for Products, Brands and More
+true
+=====================================================================================================================================
+package auto_elements;
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+
+public class test_scripts {
+
+	public static void main(String[] args)
+	{
+	        WebDriver driver = new ChromeDriver();
+
+	        driver.manage().window().maximize();
+
+	        driver.get("https://www.google.com/");
+
+	        List<WebElement> links = driver.findElements(By.tagName("a"));
+
+	        int enabled = 0;
+	        int disabled = 0;
+
+	        for (WebElement link : links)
+	        {
+	            if (link.isEnabled())
+	                enabled++;
+	            else
+	                disabled++;
+	        }
+
+	        System.out.println("Enabled Links: " + enabled);
+	        System.out.println("Disabled Links: " + disabled);
+
+	    }
+	}
+		
+WARNING: Unable to find an exact match for CDP version 155, returning the closest version; found: 152; Please update to a Selenium version that supports CDP version 155
+Enabled Links: 26
+Disabled Links: 0
+===============================================================================================================
+

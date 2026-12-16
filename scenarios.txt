@@ -1,0 +1,18 @@
+Verify that the Create Account/Register option is displayed.
+Verify that the registration page opens when clicking Create Account.
+Verify that the First name field accepts valid data.
+Verify that First name  does not accept invalid numeric data.
+Verify that the Last name field accepts valid data
+Verify that the Gender radio buttons are displayed.
+Verify that each Gender option can be selected.
+Verify that the Email field accepts a valid email.
+Verify that an invalid email format shows validation.
+Verify that the Phone number field accepts a valid phone number.
+Verify that the Phone number field does not accept invalid special characters.
+Verify that the Phone number field accepts the required number of digits.
+Verify that the Password field accepts a valid password.
+Verify that Confirm Password accepts the same password
+Verify that leaving mandatory fields empty displays validation messages.
+Verify that all valid registration details are accepted.
+Verify that clicking Register with valid details creates the account successfully.
+Verify that the newly created user can log in using valid credentials.
